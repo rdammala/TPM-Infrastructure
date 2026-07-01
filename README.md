@@ -12,4 +12,4 @@ Built with pure HTML, CSS, and JavaScript. No frameworks.
 - Magenta/Fuchsia color theme (#9 in portfolio rotation)
 
 ## Live Site
-[https://rdammala.github.io/TPM-Infrastructure/](https://rdammala.github.io/TPM-Infrastructure/)
+[https://rdammala-org.github.io/TPM-Infrastructure/](https://rdammala-org.github.io/TPM-Infrastructure/)
